@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://de5doxfehq1rd"]
+
+[ext_resource type="Texture2D" uid="uid://kwja8r7qsbol" path="res://Assets-TEMP/craftpix-net-177646-free-guns-icon-32x32-pixel-pack/1 Icons/Icon29_21.png" id="1_t8om8"]
+[ext_resource type="Script" uid="uid://bpv4icl6d2hw5" path="res://Weapons/Basic-Gun/basic_gun.gd" id="1_w3wcj"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w3wcj"]
+atlas = ExtResource("1_t8om8")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_t10ra"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w3wcj")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="BasicGun" type="Node2D" unique_id=500040343]
+scale = Vector2(0.7, 0.7)
+script = ExtResource("1_w3wcj")
+cooldown = 0.1
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=614783926]
+rotation = 0.7853982
+sprite_frames = SubResource("SpriteFrames_t10ra")
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=72839805]
+position = Vector2(18, 0)

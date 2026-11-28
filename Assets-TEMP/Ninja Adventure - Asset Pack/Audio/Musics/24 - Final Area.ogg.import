@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://c6rawjrbfeox5"
+path="res://.godot/imported/24 - Final Area.ogg-db1f53a954c6e0eb5200f408f7cefd56.oggvorbisstr"
+
+[deps]
+
+source_file="res://Assets-TEMP/Ninja Adventure - Asset Pack/Audio/Musics/24 - Final Area.ogg"
+dest_files=["res://.godot/imported/24 - Final Area.ogg-db1f53a954c6e0eb5200f408f7cefd56.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
