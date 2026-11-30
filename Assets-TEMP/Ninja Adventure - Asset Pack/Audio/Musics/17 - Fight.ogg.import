@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dm5s2t7jbq3d7"
+path="res://.godot/imported/17 - Fight.ogg-b9e442560b687e0ae4b7542a6c6aa271.oggvorbisstr"
+
+[deps]
+
+source_file="res://Assets-TEMP/Ninja Adventure - Asset Pack/Audio/Musics/17 - Fight.ogg"
+dest_files=["res://.godot/imported/17 - Fight.ogg-b9e442560b687e0ae4b7542a6c6aa271.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

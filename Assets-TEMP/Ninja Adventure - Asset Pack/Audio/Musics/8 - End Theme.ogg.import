@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://b8uk7x6essj50"
+path="res://.godot/imported/8 - End Theme.ogg-70bde20f7769659e04984fa6148c6146.oggvorbisstr"
+
+[deps]
+
+source_file="res://Assets-TEMP/Ninja Adventure - Asset Pack/Audio/Musics/8 - End Theme.ogg"
+dest_files=["res://.godot/imported/8 - End Theme.ogg-70bde20f7769659e04984fa6148c6146.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

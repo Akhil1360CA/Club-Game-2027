@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://claobawg2id7s"
+path="res://.godot/imported/11 - Clearing.ogg-754f4628a36c089afa8110a31cd8ab12.oggvorbisstr"
+
+[deps]
+
+source_file="res://Assets-TEMP/Ninja Adventure - Asset Pack/Audio/Musics/11 - Clearing.ogg"
+dest_files=["res://.godot/imported/11 - Clearing.ogg-754f4628a36c089afa8110a31cd8ab12.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

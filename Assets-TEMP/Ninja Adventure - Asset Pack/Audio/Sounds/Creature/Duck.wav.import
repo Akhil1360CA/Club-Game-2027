@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cculc1fe4s4kl"
+path="res://.godot/imported/Duck.wav-1398dad965eff41c1ed1b5b1f99c4e04.sample"
+
+[deps]
+
+source_file="res://Assets-TEMP/Ninja Adventure - Asset Pack/Audio/Sounds/Creature/Duck.wav"
+dest_files=["res://.godot/imported/Duck.wav-1398dad965eff41c1ed1b5b1f99c4e04.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
