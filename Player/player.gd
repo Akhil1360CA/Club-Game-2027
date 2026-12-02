@@ -1,7 +1,8 @@
 extends CharacterBody2D
 
 
-const SPEED = 300.0
+var walk_speed = 300.0
+var sprint_speed = 450.0
 
 var last_direction: Vector2 = Vector2.RIGHT
 var weapon: Weapon
@@ -33,7 +34,10 @@ func process_movement() -> void:
 	var direction = Input.get_vector("left", "right", "up", "down")
 	
 	if direction != Vector2.ZERO:
-		velocity = direction * SPEED
+		if Input.is_action_pressed("sprint"):
+			velocity = direction * sprint_speed
+		else:
+			velocity = direction * walk_speed
 		last_direction = direction
 	else:
 		velocity = Vector2.ZERO
