@@ -3,6 +3,8 @@ extends CharacterBody2D
 
 var walk_speed = 300.0
 var sprint_speed = 450.0
+var dodge_speed = 600.0
+var time_left_in_dodge = 0.0
 
 var last_direction: Vector2 = Vector2.RIGHT
 var weapon: Weapon
@@ -16,8 +18,8 @@ func _ready() -> void:
 	if starting_weapon:
 		equip(starting_weapon)
 
-func _physics_process(_delta: float) -> void:
-	process_movement()
+func _physics_process(delta: float) -> void:
+	process_movement(delta)
 	#update_hitbox_offset()
 	process_animation(last_direction)
 	move_and_slide()
@@ -28,12 +30,14 @@ func _physics_process(_delta: float) -> void:
 # ----------------------------------------------------------------
 # MOVEMENT & ANIMATION
 # ----------------------------------------------------------------
-func process_movement() -> void:
+func process_movement(delta) -> void:
 	# Get the input direction and handle the movement/deceleration.
 	# As good practice, you should replace UI actions with custom gameplay actions.
 	var direction = Input.get_vector("left", "right", "up", "down")
 	
-	if direction != Vector2.ZERO:
+	if time_left_in_dodge > 0:
+		velocity = last_direction * dodge_speed
+	elif direction != Vector2.ZERO:
 		if Input.is_action_pressed("sprint"):
 			velocity = direction * sprint_speed
 		else:
@@ -41,6 +45,10 @@ func process_movement() -> void:
 		last_direction = direction
 	else:
 		velocity = Vector2.ZERO
+		
+	if Input.is_action_just_pressed("sprint"):
+		time_left_in_dodge = 0.3
+	time_left_in_dodge -= delta
 
 
 func process_animation(direction: Vector2) -> void:
