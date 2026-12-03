@@ -5,6 +5,7 @@ var walk_speed = 300.0
 var sprint_speed = 450.0
 var dodge_speed = 600.0
 var time_left_in_dodge = 0.0
+@export var stamina = 3
 
 var last_direction: Vector2 = Vector2.RIGHT
 var weapon: Weapon
@@ -46,9 +47,12 @@ func process_movement(delta) -> void:
 	else:
 		velocity = Vector2.ZERO
 		
-	if Input.is_action_just_pressed("sprint"):
+	if Input.is_action_just_pressed("sprint") and stamina >= 1:
 		time_left_in_dodge = 0.3
+		stamina -= 1
 	time_left_in_dodge -= delta
+	
+	stamina = clampf(stamina + delta * 0.2, 0, 3)
 
 
 func process_animation(direction: Vector2) -> void:
